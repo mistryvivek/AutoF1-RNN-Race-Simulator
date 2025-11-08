@@ -81,7 +81,8 @@ OLD_TEAMS_MAPPING = {'AlphaTauri': 'RB',
     'Racing Point': 'Aston Martin',
     'Alfa Romeo Racing': 'Kick Sauber',
     'Alfa Romeo': 'Kick Sauber',
-    'Sauber': 'Kick Sauber'}
+    'Sauber': 'Kick Sauber',
+    'Racing Bulls': 'RB'}
 
 TEAM_MAPPINGS = {'Red Bull Racing': 0, 'Alpine': 1, 'Aston Martin': 2, 'Ferrari': 3, 'Williams': 4, 'Haas F1 Team': 5, 'RB': 6, 'Kick Sauber': 7, 'McLaren': 8, 'Mercedes': 9, 'UNKNOWN': -1} # Hulk FP1
 
@@ -92,7 +93,7 @@ STATUS_MAPPINGS = {
     'Finished': 1, 'OnTrack': 1,
 
     # Lap Behind Statuses
-    '+1 Lap': 2, '+2 Laps': 2, '+3 Laps': 2, '+6 Laps': 2, '+7 Laps': 2,
+    '+1 Lap': 2, '+2 Laps': 2, '+3 Laps': 2, '+6 Laps': 2, '+7 Laps': 2, 'Lapped': 2,
 
     # Mechanical Issues
     'Brakes': 3, 'Accident': 3, 'Collision damage': 3, 'Electrical': 3, 
